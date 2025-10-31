@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dental Clinic - Appointments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Dental Clinic</h1>
+  </header>
+
+  <!-- Landing -->
+  <div id="landing" class="container">
+    <button onclick="showForm()">Make Appointment</button>
+    <button onclick="showList()">Check Appointments</button>
+  </div>
+
+  <!-- Formulario -->
+  <div id="formulario" class="hidden">
+    <h2>Make an Appointment</h2>
+    <form id="appointmentForm">
+      <label>Name:
+        <input type="text" id="nombre" required>
+      </label>
+      <label>Surname:
+        <input type="text" id="apellidos" required>
+      </label>
+      <label>Phone:
+        <input type="text" id="telefono" required>
+      </label>
+      <label>Date:
+        <input type="date" id="fecha" required>
+      </label>
+      <label>Hour:
+        <input type="time" id="hora" required>
+      </label>
+      <label>Observations:
+        <textarea id="obs"></textarea>
+      </label>
+      <button type="submit">Confirm Appointment</button>
+      <button type="button" onclick="goHome()">Back</button>
+    </form>
+    <p id="error" style="color:red;"></p>
+  </div>
+
+  <!-- Lista -->
+  <div id="lista" class="hidden">
+    <h2>Appointments</h2>
+    <table id="tablaCitas">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Surname</th>
+          <th>Phone</th>
+          <th>Date</th>
+          <th>Hour</th>
+          <th>Obs</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpoTabla">
+        <tr><td colspan="7" style="text-align:center;">dato vacío</td></tr>
+      </tbody>
+    </table>
+    <button onclick="goHome()">Back</button>
+  </div>
+
+  <footer>
+    Dental Clinic • Tel: 600 000 000 • Calle Salud, 12 • Madrid
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
